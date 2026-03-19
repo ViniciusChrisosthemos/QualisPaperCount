@@ -1,0 +1,932 @@
+{
+  "papers": [
+    {
+      "title": "Bias and unfairness in machine learning models: a systematic review on datasets, tools, fairness metrics, and identification and mitigation methods",
+      "venue": "Big Data and Cognitive Computing",
+      "doi": "X"
+    },
+    {
+      "title": "Application of convolutional neural networks for classification of adult mosquitoes in the field",
+      "venue": "PloS one",
+      "doi": "X"
+    },
+    {
+      "title": "Benefits and challenges of virtual-reality-based industrial usability testing and design reviews: A patents landscape and literature review",
+      "venue": "Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "Bias and unfairness in machine learning models: a systematic literature review",
+      "venue": "Big Data and Cognitive Computing",
+      "doi": "X"
+    },
+    {
+      "title": "Virtual reality and digital human modeling for ergonomic assessment in industrial product development: a patent and literature review",
+      "venue": "Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "The advancement of virtual reality in automotive market research: challenges and opportunities",
+      "venue": "Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "Designing an educational metaverse: a case study of NTUniverse",
+      "venue": "Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "Evaluations of virtual and augmented reality technology-enhanced learning for higher education",
+      "venue": "Electronics",
+      "doi": "X"
+    },
+    {
+      "title": "Towards sustainable virtual reality: Gathering design guidelines for intuitive authoring tools",
+      "venue": "Sustainability",
+      "doi": "X"
+    },
+    {
+      "title": "Inteligência artificial e virtualização em ambientes virtuais de ensino e aprendizagem: desafios e perspectivas tecnológicas",
+      "venue": "ETD Educação Temática Digital",
+      "doi": "X"
+    },
+    {
+      "title": "Innovating industrial training with immersive metaverses: a method for developing cross-platform virtual reality environments",
+      "venue": "Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "Ergonomic analysis supported by virtual reality: a systematic literature review",
+      "venue": "2020 22nd Symposium on Virtual and Augmented Reality (SVR)",
+      "doi": "X"
+    },
+    {
+      "title": "Machine learning models and videos of facial regions for estimating heart rate: a review on patents, datasets, and literature",
+      "venue": "Electronics",
+      "doi": "X"
+    },
+    {
+      "title": "Visual management and gamification: an innovation for disseminating information about production to construction professionals",
+      "venue": "Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "Virtual reality on product usability testing: A systematic literature review",
+      "venue": "2020 22nd Symposium on Virtual and Augmented Reality (SVR)",
+      "doi": "X"
+    },
+    {
+      "title": "Evaluation of design guidelines for the development of intuitive virtual reality authoring tools: a case study with nvidia omniverse",
+      "venue": "2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)",
+      "doi": "X"
+    },
+    {
+      "title": "O PROCESSO ENSINO-APRENDIZAGEM EM ADMINISTRAÇÃO EM CONDIÇÕES DE HETEROGENEIDA DE: PERCEPÇÃO DE DOCENTES E DISCENTES",
+      "venue": "Administração: Ensino e Pesquisa",
+      "doi": "X"
+    },
+    {
+      "title": "Context-based patterns in machine learning bias and fairness metrics: A sensitive attributes-based approach",
+      "venue": "Big data and cognitive computing",
+      "doi": "X"
+    },
+    {
+      "title": "Dabliu, Dabliu, Dabliu: sociedade da informação. Que informação",
+      "venue": "XXXI Encontro da ANPAD",
+      "doi": "X"
+    },
+    {
+      "title": "Bias and unfairness in machine learning models: a systematic review on Datasets, tools, fairness Metrics, and identification and mitigation methods. BDCC 2023; 7: 15",
+      "venue": "DOI: https://doi. org/10.3390/bdcc7010015",
+      "doi": "X"
+    },
+    {
+      "title": "Democracia digital na área de administração: um levantamento da construção do campo no Brasil",
+      "venue": "Cadernos Gestão Pública e Cidadania",
+      "doi": "X"
+    },
+    {
+      "title": "Evaluating design guidelines for intuitive, therefore sustainable, virtual reality authoring tools",
+      "venue": "Sustainability",
+      "doi": "X"
+    },
+    {
+      "title": "Bias and unfairness in machine learning models: a systematic review on datasets, tools, fairness metrics, and identification and mitigation methods. Big Data Cogn. Comput. 7 (1)(2023)",
+      "venue": "Big Data and Cognitive Computing",
+      "doi": "X"
+    },
+    {
+      "title": "Remote heart rate prediction in virtual reality head-mounted displays using machine learning techniques",
+      "venue": "Sensors",
+      "doi": "X"
+    },
+    {
+      "title": "O processo ensino-aprendizagem em uma disciplina de administração: percepções de docentes e discentes",
+      "venue": "Anais do encontro da Associação Nacional de Pós-graduação e pesquisa em administração",
+      "doi": "X"
+    },
+    {
+      "title": "Inteligência artificial em ambientes virtuais de ensino e aprendizagem: Uma proposta de modelo",
+      "venue": "Research, Society and Development",
+      "doi": "X"
+    },
+    {
+      "title": "Política presencial versus política virtual: uma investigação no Fórum Digital de Debates entre Docentes na Universidade Federal",
+      "venue": "INTERNATIONAL MEETING OF THE IBEROAMERICAN ACADEMy OF MANAGEMENT, 6TH",
+      "doi": "X"
+    },
+    {
+      "title": "Decision support frameworks in public health emergencies: a systematic review of dynamic models in complex contexts",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "doi": "X"
+    },
+    {
+      "title": "RL-SSI Model: Adapting a Supervised Learning Approach to a Semi-Supervised Approach for Human Action Recognition",
+      "venue": "Electronics",
+      "doi": "X"
+    },
+    {
+      "title": "Sociedade da Informação",
+      "venue": "Capitalismo e Sociedade Civil",
+      "doi": "X"
+    },
+    {
+      "title": "Aplicação do saber científico: a translação do conhecimento em um instituto de ciência e tecnologia em saúde pública",
+      "venue": "Cadernos de Saúde Pública",
+      "doi": "X"
+    },
+    {
+      "title": "Analysis of brain activation and wave frequencies during a sentence completion task: a paradigm used with EEG in aphasic participants",
+      "venue": "PeerJ",
+      "doi": "X"
+    },
+    {
+      "title": "Augmented reality in education for industry 4.0: What are the barriers to adoption?",
+      "venue": "Cuadernos de Educación y Desarrollo",
+      "doi": "X"
+    },
+    {
+      "title": "Effectiveness of industrial training using virtual reality to mitigate risks associated with the work environment: a literature review",
+      "venue": "Blucher Engineering Proceedings",
+      "doi": "X"
+    },
+    {
+      "title": "Analysis of the Feasibility of Immersive Virtualization in Technical Training",
+      "venue": "International Journal of Professional Business Review: Int. J. Prof. Bus. Rev.",
+      "doi": "X"
+    },
+    {
+      "title": "Virtual reality applied to product development in the oil and gas industry: a brief review",
+      "venue": "JOURNAL OF BIOENGINEERING, TECHNOLOGIES AND HEALTH",
+      "doi": "X"
+    },
+    {
+      "title": "Automotive marketing research and virtual reality: A systematic literature review",
+      "venue": "2020 22nd Symposium on Virtual and Augmented Reality (SVR)",
+      "doi": "X"
+    },
+    {
+      "title": "Electronic government in Brazil-Measuring e-Gov appropriation by citizens and enterprises",
+      "venue": "International Journal of Electronic Government Research",
+      "doi": "X"
+    },
+    {
+      "title": "Three-dimensional coordinate calibration models for augmented reality applications in indoor industrial environments",
+      "venue": "Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "Virtual reality-based stimuli for immersive car clinics: a performance evaluation model",
+      "venue": "Big Data and Cognitive Computing",
+      "doi": "X"
+    },
+    {
+      "title": "Volume rendering: An analysis based on the HoloLens augmented reality device",
+      "venue": "2020 22nd Symposium on Virtual and Augmented Reality (SVR)",
+      "doi": "X"
+    },
+    {
+      "title": "Immersive Technologies to Height Safety: Training Evaluation and Insights",
+      "venue": "2025 IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality (AIxVR)",
+      "doi": "X"
+    },
+    {
+      "title": "Developing an University Immersive Campus: Guidelines for Beginner Developers",
+      "venue": "Symposium on Virtual and Augmented Reality",
+      "doi": "X"
+    },
+    {
+      "title": "Virtual reality authoring tools acceptance and use: An exploratory study with the UTAUT2 model",
+      "venue": "Symposium on Virtual and Augmented Reality",
+      "doi": "X"
+    },
+    {
+      "title": "Machine learning for object and action recognition in augmented and mixed reality: A literature review",
+      "venue": "Periódico/Conferência desconhecido",
+      "doi": "X"
+    },
+    {
+      "title": "Business incubators and sustainability: A literature",
+      "venue": "International Journal of Advanced Engineering Research and Science",
+      "doi": "X"
+    },
+    {
+      "title": "Limites e possibilidades da política e da democracia na Internet: um olhar a partir da realidade brasileira",
+      "venue": "Pinho, José Antonio Gomes de. Estado, sociedade e interações digitais: expectativas democráticas. Salvador: EDUFBA",
+      "doi": "X"
+    },
+    {
+      "title": "Correlation-based methods for representative fairness metric selection: An empirical study on efficiency and caveats in model evaluation",
+      "venue": "Expert systems with applications",
+      "doi": "X"
+    },
+    {
+      "title": "Enhancing Automotive Usability Testing and User Experience: Insights from Virtual Reality and Eye Tracking Integration",
+      "venue": "2025 IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality (AIxVR)",
+      "doi": "X"
+    },
+    {
+      "title": "Optimizing automotive product development: Integration of electronic control units and virtual prototypes using virtual reality",
+      "venue": "SAE Technical Paper Series",
+      "doi": "X"
+    },
+    {
+      "title": "Application of scientific knowledge: knowledge translation in an institute of science and technology in public health",
+      "venue": "Cadernos de Saúde Pública",
+      "doi": "X"
+    },
+    {
+      "title": "Advanced and sustainable technologies for automotive industry innovation",
+      "venue": "Periódico/Conferência desconhecido",
+      "doi": "X"
+    },
+    {
+      "title": "Evaluating design guidelines for intuitive virtual reality authoring tools: a NVIDIA Omniverse's experiment",
+      "venue": "Periódico/Conferência desconhecido",
+      "doi": "X"
+    },
+    {
+      "title": "Modelo conceitual de inovação e transformação digital",
+      "venue": "Revista de Ciências Empresariais da UNIPAR",
+      "doi": "X"
+    },
+    {
+      "title": "Sobreviventes do Covid e do AVC, têm em comum uma jornada de reabilitação: reflexões sobre a afasia e tecnologia",
+      "venue": "Cuadernos de Educación y Desarrollo",
+      "doi": "X"
+    },
+    {
+      "title": "VR-based product development process: opportunities and challenges in the automotive industry",
+      "venue": "Anais Estendidos do XXIV Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2022)",
+      "doi": "X"
+    },
+    {
+      "title": "Bias and unfairness in machine learning models: a systematic literature review",
+      "venue": "Big Data and Cognitive Computing",
+      "doi": "X"
+    },
+    {
+      "title": "E-democracy in administration field: mapping the construction of the field in Brazil",
+      "venue": "Cadernos Gestão Pública e Cidadania",
+      "doi": "X"
+    },
+    {
+      "title": "Dados abertos em mobilização cidadã",
+      "venue": "GV-EXECUTIVO",
+      "doi": "X"
+    },
+    {
+      "title": "Enhancing context awareness in augmented reality environments: a review of opportunities and challenges in object and action recognition through machine learning",
+      "venue": "Discover Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "Virtual Reality and Biofeedback for Automotive Experience Assessment in Industry 5.0",
+      "venue": "Anais Estendidos do XXVI Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2024)",
+      "doi": "X"
+    },
+    {
+      "title": "Simulating a virtual reality-based electrical substation: a pedagogical proposal",
+      "venue": "Symposium on Virtual and Augmented Reality",
+      "doi": "X"
+    },
+    {
+      "title": "Plataforma tecnológica como suporte para translação do conhecimento em saúde",
+      "venue": "Reciis",
+      "doi": "X"
+    },
+    {
+      "title": "A Participatory Content Authoring Workflow for Augmented Reality at Industrial Maintenance",
+      "venue": "Modern Development and Challenges in Virtual Reality",
+      "doi": "X"
+    },
+    {
+      "title": "Contribuições do sistema de controle de dados relacionados à biocarga para a melhoria da segurança em produtos da indústria (bio) farmacêutica: uma revisão sistemática",
+      "venue": "Revista Científica do UBM",
+      "doi": "X"
+    },
+    {
+      "title": "Machine learning models and facial regions videos for estimating heart rate: a review on Patents, Datasets and Literature",
+      "venue": "Electronics",
+      "doi": "X"
+    },
+    {
+      "title": "Artificial intelligence and virtualization in virtual learning environments: Challenges and technological perspectives",
+      "venue": "ETD Educação Temática Digital",
+      "doi": "X"
+    },
+    {
+      "title": "(Re) categorizando a Política e a Internet no Brasil: uma investigação com um grupo de estudantes universitários",
+      "venue": "Periódico/Conferência desconhecido",
+      "doi": "X"
+    },
+    {
+      "title": "A Rede Nossa São Paulo e os desafios da mobilização social por cidades mais justas e sustentáveis",
+      "venue": "Revista Brasileira de Casos de Ensino em Administração",
+      "doi": "X"
+    },
+    {
+      "title": "A implementação das políticas públicas brasileiras de inclusão digital",
+      "venue": "Conhecer: debate entre o público e o privado",
+      "doi": "X"
+    },
+    {
+      "title": "Biofeedback na avaliação da experiência do usuário em ambientes imersivos",
+      "venue": "Minicursos do XXV Simpósio Brasileiro de Computação Aplicada à Saúde",
+      "doi": "X"
+    },
+    {
+      "title": "IMMERSIVE EVALUATION OF INDUSTRIAL TRAININGS: AN INTERDISCIPLINARY APPROACH ON KEY QUESTIONS",
+      "venue": "Blucher Engineering Proceedings",
+      "doi": "X"
+    },
+    {
+      "title": "Aprendizado Lean Através da Realidade Virtual",
+      "venue": "Revista de Gestão e Secretariado",
+      "doi": "X"
+    },
+    {
+      "title": "BrainSpark: Um Jogo Personalizado para Estímulo Cognitivo em Pessoas com Alzheimer",
+      "venue": "Anais Estendidos do XXIV Simpósio Brasileiro de Jogos e Entretenimento Digital (SBGames 2025)",
+      "doi": "X"
+    },
+    {
+      "title": "Avaliação de realidade virtual para treinamento de profissionais da construção civil que trabalham em altura",
+      "venue": "SIMPÓSIO BRASILEIRO DE GESTÃO E ECONOMIA DA CONSTRUÇÃO",
+      "doi": "X"
+    },
+    {
+      "title": "Preliminary Design Guidelines for Evaluating Immersive Industrial Safety Training",
+      "venue": "Informatics",
+      "doi": "X"
+    },
+    {
+      "title": "Human capital guidelines for maturity models in institutes of science, technology and innovation: strengthening future competitive advantage",
+      "venue": "Cuadernos de Educación y Desarrollo",
+      "doi": "X"
+    },
+    {
+      "title": "Design Guidelines for Combining Digital Human Modeling and Virtual Reality to Foresee Workplaces Ergonomics Issues During Product Development",
+      "venue": "Applied Sciences",
+      "doi": "X"
+    },
+    {
+      "title": "VARTeL Innovation",
+      "venue": "Gaming Media and Social Effects",
+      "doi": "X"
+    },
+    {
+      "title": "Conceptual Model for Virtual Learning Environments Enhanced by Artificial Intelligence (2025)",
+      "venue": "Authorea Preprints",
+      "doi": "X"
+    },
+    {
+      "title": "Production Automation in Brazilian Pharmaceutical Industry: A Foresight Study Based on Scenario Analysis, Technology Roadmap, and System Dynamics",
+      "venue": "JOURNAL OF BIOENGINEERING, TECHNOLOGIES AND HEALTH",
+      "doi": "X"
+    },
+    {
+      "title": "Creating immersive flight simulators using NVIDIA Omniverse and X-Plane: guidelines for beginner designers",
+      "venue": "2025 IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality (AIxVR)",
+      "doi": "X"
+    },
+    {
+      "title": "Realidade virtual no teletrabalho colaborativo: aplicações, oportunidades e desafios–uma revisão da literatura",
+      "venue": "Cuadernos de Educación y Desarrollo",
+      "doi": "X"
+    },
+    {
+      "title": "The Generative AI Revolution in Immersive Technologies",
+      "venue": "Anais Estendidos do XXVI Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2024)",
+      "doi": "X"
+    },
+    {
+      "title": "An AI and virtual reality-based computational model to simulate olfactory responses: proposing a research strategy",
+      "venue": "Anais Estendidos do XXVI Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2024)",
+      "doi": "X"
+    },
+    {
+      "title": "Virtual Reality and Eye Tracking in Usability Testing for Industry 4.0",
+      "venue": "Anais Estendidos do XXVI Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2024)",
+      "doi": "X"
+    },
+    {
+      "title": "Eye Tracking and Immersive Environments: Analysing the Automotive Experience",
+      "venue": "Anais Estendidos do XXVI Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2024)",
+      "doi": "X"
+    },
+    {
+      "title": "Biofeedback in Virtual Reality: Assessing Immersive Industrial Safety Training",
+      "venue": "Anais Estendidos do XXVI Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2024)",
+      "doi": "X"
+    },
+    {
+      "title": "Exploring Mixed Reality in Digital Board Games: A Comparative Analysis of Cooperative and Competitive Modes",
+      "venue": "Symposium on Virtual and Augmented Reality",
+      "doi": "X"
+    },
+    {
+      "title": "Diretrizes para implementação de um observatório para emergências de saúde pública",
+      "venue": "OBSERVATÓRIO DE LA ECONOMÍA LATINOAMERICANA",
+      "doi": "X"
+    },
+    {
+      "title": "Computational strategy for aphasia support",
+      "venue": "Concilium",
+      "doi": "X"
+    },
+    {
+      "title": "AGENTES INTELIGENTES PARA AMBIENTES VIRTUAIS DE ENSINO E APRENDIZAGEM: UMA REVISÃO SISTEMÁTICA",
+      "venue": "HOLOS",
+      "doi": "X"
+    },
+    {
+      "title": "Potencial da educação OnLIFE e da aprendizagem imersiva para enfrentar os desafios do ensino-aprendizagem da engenharia",
+      "venue": "V RIEOnLIFE e IX WLC",
+      "doi": "X"
+    },
+    {
+      "title": "Aphasia Rehabilitation: Decision Support Model",
+      "venue": "JOURNAL OF BIOENGINEERING, TECHNOLOGIES AND HEALTH",
+      "doi": "X"
+    },
+    {
+      "title": "O Papel da Realidade Virtual na Melhoria da Ergonomia e Usabilidade do condutor no Setor Automotivo: uma breve revisão da literatura",
+      "venue": "Anais da XXIII Escola Regional de Computação Bahia, Alagoas e Sergipe (ERBASE 2023)",
+      "doi": "X"
+    },
+    {
+      "title": "POSSIBILIDADES E DESAFIOS DA TRANSLAÇÃO DO CONHECIMENTO PARA A SOCIEDADE",
+      "venue": "Revista Contemporânea",
+      "doi": "X"
+    },
+    {
+      "title": "Mobile virtual reality laboratory for industrial maintenance training: a technical and economic feasibility study",
+      "venue": "2020 22nd Symposium on Virtual and Augmented Reality (SVR)",
+      "doi": "X"
+    },
+    {
+      "title": "Sustainable virtual reality: gathering design guidelines for intuitive authoring tools",
+      "venue": "Sustainability",
+      "doi": "X"
+    },
+    {
+      "title": "BIAS AND UNFAIRNESS IN MACHINE LEARNING MODELS: A SYSTEMATIC LITERATURE REVIEW",
+      "venue": "Big Data and Cognitive Computing",
+      "doi": "X"
+    },
+    {
+      "title": "Machine learning models and facial regions videos for estimating heart rate: a review on Patents, Datasets and Literature",
+      "venue": "Electronics",
+      "doi": "X"
+    },
+    {
+      "title": "Adapting a Supervised Learning Approach to a Semi-Supervised Approach for Human Action Recognition. Electronics 2022, 11, 1471",
+      "venue": "this service allows you to tailor content to your own needs and\\textit {interests}",
+      "doi": "X"
+    },
+    {
+      "title": "Idea systems for intrapreneurship and growth of innovation: a literature review Sistemas de ideias para o intraempreendedorismo e crescimento da inovação: uma revisão da literatura",
+      "venue": "Brazilian Journal of Development",
+      "doi": "X"
+    },
+    {
+      "title": "POTENCIAL DE APLICAÇÃO DE WORKFLOW BASEADO EM REALIDADE AUMENTADA NA INSPEÇÃO EM VÁLVULAS DE SEGURANÇA",
+      "venue": "Revista e-TECH: Tecnologias para Competitividade Industrial-ISSN-1983-1838",
+      "doi": "X"
+    },
+    {
+      "title": "Spatial localization using augmented reality",
+      "venue": "Proceedings of the 20th conference of the computer-human interaction special interest group (CHISIG) of Australia on Computer-human interaction: design: activities, artefacts and environments  - OZCHI '06",
+      "doi": "X"
+    },
+    {
+      "title": "Virtual Reality and Digital Human Modeling for the Physical Ergonomic Analysis in Product Development in Industry: A Systematic Review",
+      "venue": "Periódico/Conferência desconhecido",
+      "doi": "X"
+    },
+    {
+      "title": "INTELIGENCIA ARTIFICIAL Y VIRTUALIZACIÓN EN ENTORNOS VIRTUALES DE ENSEÑANZA Y APRENDIZAJE: RETOS Y PERSPECTIVAS TECNOLÓGICAS",
+      "venue": "ETD Educação Temática Digital",
+      "doi": "X"
+    },
+    {
+      "title": "Artificial intelligence in virtual teaching and learning environments: A model proposal",
+      "venue": "Periódico/Conferência desconhecido",
+      "doi": "X"
+    },
+    {
+      "title": "Visualização de Dados Volumétricos: Uma Análise Baseada no Dispositivo de Realidade Aumentada HoloLens",
+      "venue": "Anais do XII Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2021)",
+      "doi": "X"
+    },
+    {
+      "title": "Sistemas de posicionamento indoor (IPS) para aplicações de realidade aumentada: uma avaliação da precisão",
+      "venue": "Revista Brasileira de Computação Aplicada",
+      "doi": "X"
+    },
+    {
+      "title": "DOS VINTE RÉIS AOS VINTE CENTAVOS",
+      "venue": "Artefatos Digitais para mobilização da Sociedade Civil",
+      "doi": "X"
+    },
+    {
+      "title": "A Tecnologia Social como Conteúdo na Formação de Administradores: Uma Análise da Sensibilização de um Grupo de Estudantes Universitários",
+      "venue": "NAU Social",
+      "doi": "X"
+    },
+    {
+      "title": "A construção da participação digital e o papel da tecnologia: o caso da consulta pública você no parlamento no município de São Paulo",
+      "venue": "Revista Univap",
+      "doi": "X"
+    },
+    {
+      "title": "THE TEACHING-LEARNING PROCESS FOR ADMINISTRATION CLASSES IN HETEROGENEOUS CONDITIONS: STUDENTS’AND TEACHERS’PERCEPTIONS",
+      "venue": "ELT Journal",
+      "doi": "X"
+    },
+    {
+      "title": "A Rede Nossa São Paulo e os desafios da mobilização social por cidades mais justas e sustentáveis (Notas de Ensino)",
+      "venue": "Revista Brasileira de Casos de Ensino em Administração",
+      "doi": "X"
+    },
+    {
+      "title": "Governança nas contratações por órgãos públicos brasileiros: Caracterização do estado da arte",
+      "venue": "Tópicos em Administração Volume 48",
+      "doi": "X"
+    },
+    {
+      "title": "A DEEP LEARNING APPROACH WITH WAVELETS TO FORECASTING TROPOSPHERIC OZONE IN A TROPICAL METROPOLITAN REGION",
+      "venue": "Blucher Engineering Proceedings",
+      "doi": "X"
+    },
+    {
+      "title": "REALIDADE AUMENTADA E EEICIENCIA NA",
+      "venue": "O Futuro da Educação na Era da Inteligência Artificial Um Guia Completo para Educadores Entenderem e Aplicarem as Novas Tecnologias",
+      "doi": "X"
+    },
+    {
+      "title": "AUTOMOTIVE MARKETING RESEARCH AND VIRTUAL REALITY: A REVIEW OF RECENT PATENTS",
+      "venue": "Blucher Engineering Proceedings",
+      "doi": "X"
+    },
+    {
+      "title": "IMAGE SEGMENTATION FOR PEOPLE IDENTIFICATION: AN EVALUATION OF UNSUPERVISED TECHNIQUES",
+      "venue": "Blucher Engineering Proceedings",
+      "doi": "X"
+    },
+    {
+      "title": "ERGONOMIC ANALYSIS SUPPORTED BY VIRTUAL REALITY: A REVIEW OF RECENT PATENTS",
+      "venue": "Blucher Engineering Proceedings",
+      "doi": "X"
+    },
+    {
+      "title": "O uso das novas tecnologias por redes de mobilização civis no Brasil: reflexões sobre possibilidades e riscos à luz da Teoria Crítica da Tecnologia",
+      "venue": "Ciências sociais em foco vol.01",
+      "doi": "X"
+    },
+    {
+      "title": "PROPOSTA DE MODELO BASEADO EM PROCESSAMENTO DE IMAGENS PARA CLASSIFICAÇÃO AUTOMÁTICA DE MOSQUITOS",
+      "venue": "Anais do X Congresso Nacional de Engenharia Mecânica",
+      "doi": "X"
+    },
+    {
+      "title": "FERRAMENTAS E TÉCNICAS PARA A AVALIAÇÃO DE PROJETOS DE INOVAÇÃO RADICAL OU DE GRANDES INCERTEZAS: UMA REVISÃO INTEGRATIVA DE LITERATURA",
+      "venue": "Blucher Engineering Proceedings",
+      "doi": "X"
+    },
+    {
+      "title": "Ciência, Tecnologia e Inovação: Desafio para um Mundo Global",
+      "venue": "Periódico/Conferência desconhecido",
+      "doi": "X"
+    }
+  ],
+  "venues": [
+    {
+      "venue": "Big Data and Cognitive Computing",
+      "qualis": "A2"
+    },
+    {
+      "venue": "PloS one",
+      "qualis": "A2"
+    },
+    {
+      "venue": "Applied Sciences",
+      "qualis": "A2"
+    },
+    {
+      "venue": "Electronics",
+      "qualis": "A2"
+    },
+    {
+      "venue": "Sustainability",
+      "qualis": "A1"
+    },
+    {
+      "venue": "ETD Educação Temática Digital",
+      "qualis": "X"
+    },
+    {
+      "venue": "2020 22nd Symposium on Virtual and Augmented Reality (SVR)",
+      "qualis": "A4"
+    },
+    {
+      "venue": "2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)",
+      "qualis": "X"
+    },
+    {
+      "venue": "Administração: Ensino e Pesquisa",
+      "qualis": "X"
+    },
+    {
+      "venue": "Big data and cognitive computing",
+      "qualis": "A2"
+    },
+    {
+      "venue": "XXXI Encontro da ANPAD",
+      "qualis": "B3"
+    },
+    {
+      "venue": "DOI: https://doi. org/10.3390/bdcc7010015",
+      "qualis": "X"
+    },
+    {
+      "venue": "Cadernos Gestão Pública e Cidadania",
+      "qualis": "X"
+    },
+    {
+      "venue": "Sensors",
+      "qualis": "X"
+    },
+    {
+      "venue": "Anais do encontro da Associação Nacional de Pós-graduação e pesquisa em administração",
+      "qualis": "B3"
+    },
+    {
+      "venue": "Research, Society and Development",
+      "qualis": "X"
+    },
+    {
+      "venue": "INTERNATIONAL MEETING OF THE IBEROAMERICAN ACADEMy OF MANAGEMENT, 6TH",
+      "qualis": "X"
+    },
+    {
+      "venue": "International Journal of Environmental Research and Public Health",
+      "qualis": "A1"
+    },
+    {
+      "venue": "Capitalismo e Sociedade Civil",
+      "qualis": "X"
+    },
+    {
+      "venue": "Cadernos de Saúde Pública",
+      "qualis": "A4"
+    },
+    {
+      "venue": "PeerJ",
+      "qualis": "A2"
+    },
+    {
+      "venue": "Cuadernos de Educación y Desarrollo",
+      "qualis": "A4"
+    },
+    {
+      "venue": "Blucher Engineering Proceedings",
+      "qualis": "X"
+    },
+    {
+      "venue": "International Journal of Professional Business Review: Int. J. Prof. Bus. Rev.",
+      "qualis": "X"
+    },
+    {
+      "venue": "JOURNAL OF BIOENGINEERING, TECHNOLOGIES AND HEALTH",
+      "qualis": "X"
+    },
+    {
+      "venue": "International Journal of Electronic Government Research",
+      "qualis": "A2"
+    },
+    {
+      "venue": "2025 IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality (AIxVR)",
+      "qualis": "X"
+    },
+    {
+      "venue": "Symposium on Virtual and Augmented Reality",
+      "qualis": "A4"
+    },
+    {
+      "venue": "Periódico/Conferência desconhecido",
+      "qualis": "X"
+    },
+    {
+      "venue": "International Journal of Advanced Engineering Research and Science",
+      "qualis": "X"
+    },
+    {
+      "venue": "Pinho, José Antonio Gomes de. Estado, sociedade e interações digitais: expectativas democráticas. Salvador: EDUFBA",
+      "qualis": "X"
+    },
+    {
+      "venue": "Expert systems with applications",
+      "qualis": "A1"
+    },
+    {
+      "venue": "SAE Technical Paper Series",
+      "qualis": "X"
+    },
+    {
+      "venue": "Revista de Ciências Empresariais da UNIPAR",
+      "qualis": "X"
+    },
+    {
+      "venue": "Anais Estendidos do XXIV Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2022)",
+      "qualis": "A4"
+    },
+    {
+      "venue": "GV-EXECUTIVO",
+      "qualis": "X"
+    },
+    {
+      "venue": "Discover Applied Sciences",
+      "qualis": "X"
+    },
+    {
+      "venue": "Anais Estendidos do XXVI Simpósio de Realidade Virtual e Aumentada (SVR Estendido 2024)",
+      "qualis": "A4"
+    },
+    {
+      "venue": "Reciis",
+      "qualis": "X"
+    },
+    {
+      "venue": "Modern Development and Challenges in Virtual Reality",
+      "qualis": "X"
+    },
+    {
+      "venue": "Revista Científica do UBM",
+      "qualis": "X"
+    },
+    {
+      "venue": "Revista Brasileira de Casos de Ensino em Administração",
+      "qualis": "X"
+    },
+    {
+      "venue": "Conhecer: debate entre o público e o privado",
+      "qualis": "X"
+    },
+    {
+      "venue": "Minicursos do XXV Simpósio Brasileiro de Computação Aplicada à Saúde",
+      "qualis": "A4"
+    },
+    {
+      "venue": "Revista de Gestão e Secretariado",
+      "qualis": "X"
+    },
+    {
+      "venue": "Anais Estendidos do XXIV Simpósio Brasileiro de Jogos e Entretenimento Digital (SBGames 2025)",
+      "qualis": "A4"
+    },
+    {
+      "venue": "SIMPÓSIO BRASILEIRO DE GESTÃO E ECONOMIA DA CONSTRUÇÃO",
+      "qualis": "X"
+    },
+    {
+      "venue": "Informatics",
+      "qualis": "X"
+    },
+    {
+      "venue": "Gaming Media and Social Effects",
+      "qualis": "X"
+    },
+    {
+      "venue": "Authorea Preprints",
+      "qualis": "X"
+    },
+    {
+      "venue": "OBSERVATÓRIO DE LA ECONOMÍA LATINOAMERICANA",
+      "qualis": "X"
+    },
+    {
+      "venue": "Concilium",
+      "qualis": "X"
+    },
+    {
+      "venue": "HOLOS",
+      "qualis": "X"
+    },
+    {
+      "venue": "V RIEOnLIFE e IX WLC",
+      "qualis": "X"
+    },
+    {
+      "venue": "Anais da XXIII Escola Regional de Computação Bahia, Alagoas e Sergipe (ERBASE 2023)",
+      "qualis": "X"
+    },
+    {
+      "venue": "Revista Contemporânea",
+      "qualis": "X"
+    },
+    {
+      "venue": "this service allows you to tailor content to your own needs and\\textit {interests}",
+      "qualis": "X"
+    },
+    {
+      "venue": "Brazilian Journal of Development",
+      "qualis": "X"
+    },
+    {
+      "venue": "Revista e-TECH: Tecnologias para Competitividade Industrial-ISSN-1983-1838",
+      "qualis": "X"
+    },
+    {
+      "venue": "Proceedings of the 20th conference of the computer-human interaction special interest group (CHISIG) of Australia on Computer-human interaction: design: activities, artefacts and environments  - OZCHI '06",
+      "qualis": "X"
+    },
+    {
+      "venue": "Anais do XII Workshop de Computação Aplicada à Gestão do Meio Ambiente e Recursos Naturais (WCAMA 2021)",
+      "qualis": "B4"
+    },
+    {
+      "venue": "Revista Brasileira de Computação Aplicada",
+      "qualis": "X"
+    },
+    {
+      "venue": "Artefatos Digitais para mobilização da Sociedade Civil",
+      "qualis": "X"
+    },
+    {
+      "venue": "NAU Social",
+      "qualis": "X"
+    },
+    {
+      "venue": "Revista Univap",
+      "qualis": "X"
+    },
+    {
+      "venue": "ELT Journal",
+      "qualis": "X"
+    },
+    {
+      "venue": "Tópicos em Administração Volume 48",
+      "qualis": "X"
+    },
+    {
+      "venue": "O Futuro da Educação na Era da Inteligência Artificial Um Guia Completo para Educadores Entenderem e Aplicarem as Novas Tecnologias",
+      "qualis": "X"
+    },
+    {
+      "venue": "Ciências sociais em foco vol.01",
+      "qualis": "X"
+    },
+    {
+      "venue": "Anais do X Congresso Nacional de Engenharia Mecânica",
+      "qualis": "X"
+    }
+  ],
+  "qualis_counts": [
+    {
+      "qualis": "A2",
+      "count": 23
+    },
+    {
+      "qualis": "A1",
+      "count": 5
+    },
+    {
+      "qualis": "X",
+      "count": 69
+    },
+    {
+      "qualis": "A4",
+      "count": 24
+    },
+    {
+      "qualis": "B3",
+      "count": 2
+    },
+    {
+      "qualis": "B4",
+      "count": 1
+    }
+  ]
+}

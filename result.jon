@@ -1,0 +1,111 @@
+{
+  "papers": [
+    {
+      "title": "Immersive Modeling Framework for Training Applications",
+      "venue": "2023 IEEE International Conference on Advanced Learning Technologies (ICALT)",
+      "doi": "X"
+    },
+    {
+      "title": "Using Frameworks to Develop Augmented Reality Training in Industry: A Systematic Review",
+      "venue": "Lecture Notes in Networks and Systems",
+      "doi": "X"
+    },
+    {
+      "title": "Using Frameworks to Develop Augmented Reality Training in Industry: A Systematic",
+      "venue": "Intelligent Systems and Applications: Proceedings of the 2025 Intelligent Systems Conference (IntelliSys) Volume 4",
+      "doi": "X"
+    },
+    {
+      "title": "Development of a Respiratory Motion Video Based Monitor for Noninvasive Mechanical Ventilation Synchronization in Premature Infants",
+      "venue": "2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)",
+      "doi": "X"
+    },
+    {
+      "title": "Automatic Detection of Common Gastroenterological Diseases Using a Small Dataset: A Two-Phase Image Processing Method",
+      "venue": "Lecture Notes in Networks and Systems",
+      "doi": "X"
+    },
+    {
+      "title": "Visualization of crowd contamination simulations using Immersive Virtual Reality",
+      "venue": "2024 IEEE 48th Annual Computers, Software, and Applications Conference (COMPSAC)",
+      "doi": "X"
+    },
+    {
+      "title": "Investigating Radiological Diagnosis Through Smartphone-Based Virtual Reality Applications: A User Study",
+      "venue": "2024 IEEE 48th Annual Computers, Software, and Applications Conference (COMPSAC)",
+      "doi": "X"
+    },
+    {
+      "title": "Criação imersiva de roteiros para treinamentos de tarefas manuais",
+      "venue": "REVISTA FOCO",
+      "doi": "X"
+    },
+    {
+      "title": "A Framework for AR Treasure Hunt Design",
+      "venue": "Symposium on Virtual and Augmented Reality",
+      "doi": "X"
+    },
+    {
+      "title": "A Framework for AR Treasure Hunt Design.",
+      "venue": "Symposium on Virtual and Augmented Reality",
+      "doi": "X"
+    },
+    {
+      "title": "Framework para o desenvolvimento de aplicações de treinamento da operação de máquinas utilizando realidade aumentada",
+      "venue": "Colloquium Exactarum",
+      "doi": "X"
+    }
+  ],
+  "venues": [
+    {
+      "venue": "2023 IEEE International Conference on Advanced Learning Technologies (ICALT)",
+      "qualis": "A3"
+    },
+    {
+      "venue": "Lecture Notes in Networks and Systems",
+      "qualis": "X"
+    },
+    {
+      "venue": "Intelligent Systems and Applications: Proceedings of the 2025 Intelligent Systems Conference (IntelliSys) Volume 4",
+      "qualis": "A4"
+    },
+    {
+      "venue": "2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)",
+      "qualis": "A2"
+    },
+    {
+      "venue": "2024 IEEE 48th Annual Computers, Software, and Applications Conference (COMPSAC)",
+      "qualis": "A2"
+    },
+    {
+      "venue": "REVISTA FOCO",
+      "qualis": "X"
+    },
+    {
+      "venue": "Symposium on Virtual and Augmented Reality",
+      "qualis": "A4"
+    },
+    {
+      "venue": "Colloquium Exactarum",
+      "qualis": "X"
+    }
+  ],
+  "qualis_counts": [
+    {
+      "qualis": "A3",
+      "count": 1
+    },
+    {
+      "qualis": "X",
+      "count": 4
+    },
+    {
+      "qualis": "A4",
+      "count": 3
+    },
+    {
+      "qualis": "A2",
+      "count": 3
+    }
+  ]
+}
